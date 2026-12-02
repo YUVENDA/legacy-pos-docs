@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, noai, noimageai">
+<title>Kassen-Designer starten und einrichten | Produkte</title>
+<meta name="description" content="Der Kassen-Designer legt die Oberfläche und einen großen Teil des Verhaltens der ITR Kasse fest. Diese Seite beschreibt, wie Sie den Designer starten, auf das richtige Arbeitsverzeichnis und die Kasse">
+<link rel="icon" type="image/png" sizes="256x256" href="../../assets/favicon-256.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon-180.png">
+<link rel="stylesheet" href="../../assets/stil.css?v=6b54f655">
+<script>(function(){var w=document.documentElement,m=null;w.classList.add("js");try{m=localStorage.getItem("itr-doku-modus")}catch(e){}if(m==="dunkel"||(!m&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)){w.classList.add("dunkel")}})();</script>
+</head>
+<body>
+<header class="kopf">
+  <div class="kopf-innen">
+    <a class="kopf-logo" href="../../index.html"><img src="../../assets/logo.png" alt="IT Relations"></a>
+    <div class="kopf-suche">
+      <input type="search" id="suchfeld" placeholder="Alle Inhalte durchsuchen" autocomplete="off"
+             aria-label="Suchen" data-auf="../../">
+      <div id="suchergebnis" hidden></div>
+    </div>
+    <a class="sprung" href="#navigation">Zur Navigation</a>
+    <span class="kopf-firma">IT Relations GmbH</span>
+    <button type="button" class="kopf-modus" id="modusknopf" aria-pressed="false"
+            title="Dunkler Modus" aria-label="Dunkler Modus">
+      <svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.3 22c-5.5 0-10-4.5-10-10 0-4.4 2.9-8.3 7.1-9.6a.8.8 0 0 1 1 1 7.6 7.6 0 0 0 9.5 9.5.8.8 0 0 1 1 1C19.6 18.9 16.2 22 12.3 22z"/></svg>
+      <svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>
+    </button>
+  </div>
+</header>
+<div class="rahmen">
+  <aside class="spalte-links" id="navigation"><nav class="nav" aria-label="Inhalt"><a class="nav-wurzel" href="../../index.html">ITR POS Partner</a><details class="nav-buch"><summary><a href="../../news-releases-pcT/index.html">News &amp; Releases</a></summary><a class="nav-seite" href="../../news-releases-pcT/itr-pos.html">ITR POS</a><a class="nav-seite" href="../../news-releases-pcT/partnerportal.html">Partnerportal</a><a class="nav-seite" href="../../news-releases-pcT/erp-cloud-cloud-cp.html">ERP Cloud (Cloud CP)</a></details><details class="nav-buch"><summary><a href="../../schnellstart/index.html">Schnellstart</a></summary><a class="nav-seite" href="../../schnellstart/standalone-kasse-und-betrieb-mit-centralpoint.html">Standalone-Kasse und Betrieb mit CentralPoint</a><a class="nav-seite" href="../../schnellstart/wie-diese-dokumentation-aufgebaut-ist.html">Wie diese Dokumentation aufgebaut ist</a><a class="nav-seite" href="../../schnellstart/produktlandschaft-im-uberblick.html">Produktlandschaft im Überblick</a><a class="nav-seite" href="../../schnellstart/rollen-hersteller-partner-endkunde.html">Rollen: Hersteller, Partner, Endkunde</a><a class="nav-seite" href="../../schnellstart/glossar-und-abkurzungen.html">Glossar und Abkürzungen</a><a class="nav-seite" href="../../schnellstart/cloud-dienste-erp-cloud-und-cloud-centralpoint.html">Cloud-Dienste: ERP Cloud und Cloud-CentralPoint</a></details><details class="nav-buch pfad" open><summary><a href="../../produkte/index.html">Produkte</a></summary><details class="nav-kapitel"><summary><a href="../../produkte/itr-kasse/index.html">ITR Kasse</a></summary><a class="nav-seite" href="../../produkte/itr-kasse/funktionsweise-der-itr-kasse.html">Funktionsweise der ITR Kasse</a><a class="nav-seite" href="../../produkte/itr-kasse/itr-kasse-installieren.html">ITR Kasse installieren</a><a class="nav-seite" href="../../produkte/itr-kasse/ersteinrichtung-mit-dem-setup-wizard.html">Ersteinrichtung mit dem Setup-Wizard</a><a class="nav-seite" href="../../produkte/itr-kasse/kasse-mit-dem-centralpoint-verbinden.html">Kasse mit dem CentralPoint verbinden</a><a class="nav-seite" href="../../produkte/itr-kasse/daten-von-hand-synchronisieren.html">Daten von Hand synchronisieren</a><a class="nav-seite" href="../../produkte/itr-kasse/zeitauftrage-und-jobs-einrichten.html">Zeitaufträge und Jobs einrichten</a><a class="nav-seite" href="../../produkte/itr-kasse/altersnachweis-fur-artikel-einrichten.html">Altersnachweis für Artikel einrichten</a><a class="nav-seite" href="../../produkte/itr-kasse/automatisches-runden-von-bonsummen.html">Automatisches Runden von Bonsummen</a></details><details class="nav-kapitel pfad" open><summary><a href="../../produkte/kassen-designer/index.html">Kassen-Designer</a></summary><a class="nav-seite" href="../../produkte/kassen-designer/kassenmasken-anpassen-grundlagen.html">Kassenmasken anpassen: Grundlagen</a><a class="nav-seite" href="../../produkte/kassen-designer/button-aktionen-referenz.html">Button-Aktionen: Referenz</a><a class="nav-seite" href="../../produkte/kassen-designer/enableconditions-referenz.html">EnableConditions: Referenz</a><a class="nav-seite aktuell" href="../../produkte/kassen-designer/kassen-designer-starten-und-einrichten.html">Kassen-Designer starten und einrichten</a><a class="nav-seite" href="../../produkte/kassen-designer/panels-gestalten.html">Panels gestalten</a><a class="nav-seite" href="../../produkte/kassen-designer/bon-und-bestelltabellen-gestalten.html">Bon- und Bestelltabellen gestalten</a><a class="nav-seite" href="../../produkte/kassen-designer/geanderte-masken-auf-die-kassen-ubertragen.html">Geänderte Masken auf die Kassen übertragen</a><a class="nav-seite" href="../../produkte/kassen-designer/bon-browser-konfigurieren-funktionen-und-rechte.html">Bon-Browser konfigurieren: Funktionen und Rechte</a><a class="nav-seite" href="../../produkte/kassen-designer/bon-parken-einrichten.html">Bon parken einrichten</a></details><details class="nav-kapitel"><summary><a href="../../produkte/centralpoint/index.html">CentralPoint</a></summary><a class="nav-seite" href="../../produkte/centralpoint/datenbank-fur-den-centralpoint-einrichten.html">Datenbank für den CentralPoint einrichten</a><a class="nav-seite" href="../../produkte/centralpoint/centralpoint-installieren.html">CentralPoint installieren</a><a class="nav-seite" href="../../produkte/centralpoint/preise-steuern.html">Preise steuern</a><a class="nav-seite" href="../../produkte/centralpoint/lagerverwaltung-einrichten.html">Lagerverwaltung einrichten</a><a class="nav-seite" href="../../produkte/centralpoint/bundle-artikel-einrichten.html">Bundle-Artikel einrichten</a><a class="nav-seite" href="../../produkte/centralpoint/druckoptionen-der-bon-typen-referenz.html">Druckoptionen der Bon-Typen: Referenz</a><a class="nav-seite" href="../../produkte/centralpoint/ticket-designvorlagen-referenz.html">Ticket-Designvorlagen: Referenz</a><a class="nav-seite" href="../../produkte/centralpoint/gratisartikel-zum-hauptartikel-einrichten.html">Gratisartikel zum Hauptartikel einrichten</a><a class="nav-seite" href="../../produkte/centralpoint/mengenangebot-mit-menuerkennung-einrichten.html">Mengenangebot mit Menüerkennung einrichten</a></details><details class="nav-kapitel"><summary><a href="../../produkte/pos-gastro-app/index.html">POS Gastro App</a></summary><a class="nav-seite" href="../../produkte/pos-gastro-app/funktionsweise.html">Funktionsweise</a><a class="nav-seite" href="../../produkte/pos-gastro-app/in-betrieb-nehmen.html">In Betrieb nehmen</a><a class="nav-seite" href="../../produkte/pos-gastro-app/im-alltag-arbeiten.html">Im Alltag arbeiten</a><a class="nav-seite" href="../../produkte/pos-gastro-app/storungen-beheben.html">Störungen beheben</a></details><details class="nav-kapitel"><summary><a href="../../produkte/pos-kuchenmonitor/index.html">POS Küchenmonitor</a></summary><a class="nav-seite" href="../../produkte/pos-kuchenmonitor/funktionsweise-kuchenmonitor.html">Funktionsweise Küchenmonitor</a><a class="nav-seite" href="../../produkte/pos-kuchenmonitor/kuchenmonitor-in-betrieb-nehmen.html">Küchenmonitor in Betrieb nehmen</a><a class="nav-seite" href="../../produkte/pos-kuchenmonitor/abholnummer-auf-dem-kundenbeleg.html">Abholnummer auf dem Kundenbeleg</a><a class="nav-seite" href="../../produkte/pos-kuchenmonitor/kuchenmonitor-storungen-beheben.html">Küchenmonitor: Störungen beheben</a><a class="nav-seite" href="../../produkte/pos-kuchenmonitor/kuchenmonitor-im-alltag-bedienen.html">Küchenmonitor im Alltag bedienen</a></details><details class="nav-kapitel"><summary><a href="../../produkte/goodcompanydaemon/index.html">GoodCompanyDaemon</a></summary><a class="nav-seite" href="../../produkte/goodcompanydaemon/funktionsweise-O0j.html">Funktionsweise</a><a class="nav-seite" href="../../produkte/goodcompanydaemon/goodcompanydaemon-installieren.html">GoodCompanyDaemon installieren</a></details><details class="nav-kapitel"><summary><a href="../../produkte/ebon/index.html">eBon</a></summary><a class="nav-seite" href="../../produkte/ebon/funktionsweise-von-ebon-und-ebon-plus.html">Funktionsweise von eBon und eBon Plus</a><a class="nav-seite" href="../../produkte/ebon/ebon-einrichten.html">eBon einrichten</a><a class="nav-seite" href="../../produkte/ebon/umsatz-app-einrichten.html">Umsatz-App einrichten</a></details></details><details class="nav-buch"><summary><a href="../../losungen/index.html">Lösungen</a></summary><a class="nav-seite" href="../../losungen/waagen.html">Waagen</a><a class="nav-seite" href="../../losungen/ticketing.html">Ticketing</a></details><details class="nav-buch"><summary><a href="../../schnittstellen/index.html">Schnittstellen</a></summary><details class="nav-kapitel"><summary><a href="../../schnittstellen/datev/index.html">DATEV</a></summary><a class="nav-seite" href="../../schnittstellen/datev/datev-export-einrichten.html">DATEV-Export einrichten</a></details><details class="nav-kapitel"><summary><a href="../../schnittstellen/erpsync/index.html">ERPSync</a></summary><a class="nav-seite" href="../../schnittstellen/erpsync/erpsync-einrichten.html">ERPSync einrichten</a></details><details class="nav-kapitel"><summary><a href="../../schnittstellen/orgasoft/index.html">Orgasoft</a></summary><a class="nav-seite" href="../../schnittstellen/orgasoft/orgasoft-anbindung-einrichten.html">Orgasoft-Anbindung einrichten</a></details></details><details class="nav-buch"><summary><a href="../../betrieb-administration/index.html">Betrieb &amp; Administration</a></summary><a class="nav-seite" href="../../betrieb-administration/branding-und-erscheinungsbild-anpassen.html">Branding und Erscheinungsbild anpassen</a><details class="nav-kapitel"><summary><a href="../../betrieb-administration/infrastruktur/index.html">Infrastruktur</a></summary><a class="nav-seite" href="../../betrieb-administration/infrastruktur/systemvoraussetzungen.html">Systemvoraussetzungen</a><a class="nav-seite" href="../../betrieb-administration/infrastruktur/netzwerk-und-ports.html">Netzwerk und Ports</a><a class="nav-seite" href="../../betrieb-administration/infrastruktur/updates-einspielen.html">Updates einspielen</a><a class="nav-seite" href="../../betrieb-administration/infrastruktur/protokolldateien-und-diagnose.html">Protokolldateien und Diagnose</a><a class="nav-seite" href="../../betrieb-administration/infrastruktur/datenbank-sichern-und-wiederherstellen.html">Datenbank sichern und wiederherstellen</a><a class="nav-seite" href="../../betrieb-administration/infrastruktur/fernwartung-und-zugriff-auf-kassen.html">Fernwartung und Zugriff auf Kassen</a></details><details class="nav-kapitel"><summary><a href="../../betrieb-administration/benutzer-und-sicherheit/index.html">Benutzer und Sicherheit</a></summary><a class="nav-seite" href="../../betrieb-administration/benutzer-und-sicherheit/bediener-und-rechte-einrichten.html">Bediener und Rechte einrichten</a><a class="nav-seite" href="../../betrieb-administration/benutzer-und-sicherheit/datenbankbenutzer-und-ssl.html">Datenbankbenutzer und SSL</a></details><details class="nav-kapitel"><summary><a href="../../betrieb-administration/peripherie/index.html">Peripherie</a></summary><a class="nav-seite" href="../../betrieb-administration/peripherie/bondrucker-einrichten.html">Bondrucker einrichten</a><a class="nav-seite" href="../../betrieb-administration/peripherie/kundendisplay-einrichten.html">Kundendisplay einrichten</a><a class="nav-seite" href="../../betrieb-administration/peripherie/kassenschublade-einrichten.html">Kassenschublade einrichten</a><a class="nav-seite" href="../../betrieb-administration/peripherie/scanner-einrichten.html">Scanner einrichten</a><a class="nav-seite" href="../../betrieb-administration/peripherie/ec-terminal-anbinden.html">EC-Terminal anbinden</a><a class="nav-seite" href="../../betrieb-administration/peripherie/smarttill-kassenschublade-anbinden.html">SMARTtill-Kassenschublade anbinden</a><a class="nav-seite" href="../../betrieb-administration/peripherie/cashlogy-einrichten.html">Cashlogy einrichten</a></details><details class="nav-kapitel"><summary><a href="../../betrieb-administration/lizenzen-und-partnerportal/index.html">Lizenzen und Partnerportal</a></summary><a class="nav-seite" href="../../betrieb-administration/lizenzen-und-partnerportal/funktionsweise-des-partnerportals.html">Funktionsweise des Partnerportals</a><a class="nav-seite" href="../../betrieb-administration/lizenzen-und-partnerportal/endkunden-filialen-und-kassen-anlegen.html">Endkunden, Filialen und Kassen anlegen</a><a class="nav-seite" href="../../betrieb-administration/lizenzen-und-partnerportal/lizenzen-im-shop-bestellen.html">Lizenzen im Shop bestellen</a><a class="nav-seite" href="../../betrieb-administration/lizenzen-und-partnerportal/partnerzugang-verwalten.html">Partnerzugang verwalten</a><a class="nav-seite" href="../../betrieb-administration/lizenzen-und-partnerportal/lizenz-ins-neue-partnerportal-migrieren.html">Lizenz ins neue Partnerportal migrieren</a></details></details><details class="nav-buch"><summary><a href="../../fiskalisierung/index.html">Fiskalisierung</a></summary><a class="nav-seite" href="../../fiskalisierung/fiskalisierung-uberblick-fur-partner.html">Fiskalisierung: Überblick für Partner</a><a class="nav-seite" href="../../fiskalisierung/tse-hardware-swissbit-in-betrieb-nehmen.html">TSE Hardware (Swissbit) in Betrieb nehmen</a><a class="nav-seite" href="../../fiskalisierung/cloud-tse-fiskaly-in-betrieb-nehmen.html">Cloud-TSE (fiskaly) in Betrieb nehmen</a><a class="nav-seite" href="../../fiskalisierung/tse-pin-und-puk-verwalten.html">TSE-PIN und PUK verwalten</a><a class="nav-seite" href="../../fiskalisierung/tse-firmware-aktualisieren.html">TSE-Firmware aktualisieren</a><a class="nav-seite" href="../../fiskalisierung/abgelaufene-tse-austauschen.html">Abgelaufene TSE austauschen</a><a class="nav-seite" href="../../fiskalisierung/tse-tar-exportieren.html">TSE-TAR exportieren</a></details><details class="nav-buch"><summary><a href="../../faq-troubleshooting/index.html">FAQ &amp; Troubleshooting</a></summary><a class="nav-seite" href="../../faq-troubleshooting/datenbank-update-schlagt-fehl-collations.html">Datenbank-Update schlägt fehl (Collations)</a><a class="nav-seite" href="../../faq-troubleshooting/fernwartung-schwarzbild-an-der-kasse.html">Fernwartung: Schwarzbild an der Kasse</a><a class="nav-seite" href="../../faq-troubleshooting/tse-meldet-einen-fehler.html">TSE meldet einen Fehler</a><a class="nav-seite" href="../../faq-troubleshooting/proxy-keine-lizenz-und-clouddaten.html">Proxy: keine Lizenz- und Clouddaten</a><a class="nav-seite" href="../../faq-troubleshooting/datenbank-sperrt-host-many-connection-errors.html">Datenbank sperrt Host (many connection errors)</a><a class="nav-seite" href="../../faq-troubleshooting/ebon-link-nicht-gefunden.html">eBon-Link „nicht gefunden“</a></details></nav></aside>
+  <main class="spalte-mitte" id="inhalt"><div class="seitenkopf"><nav class="brotkrumen-nav" aria-label="Sie sind hier"><ol class="brotkrumen"><li><a href="../../produkte/index.html">Produkte</a></li><li><a href="../../produkte/kassen-designer/index.html">Kassen-Designer</a></li><li><span aria-current="page">Kassen-Designer starten und einrichten</span></li></ol></nav><h1>Kassen-Designer starten und einrichten</h1><p class="seitenmeta">Letzte &Auml;nderung 25.11.2026 &middot; Version 2 &middot; Seiten-ID 788</p></div><div class="inhalt"><p id="bkmrk-der-kassen-designer-">Der Kassen-Designer legt die Oberfläche und einen großen Teil des Verhaltens der ITR Kasse fest. Diese Seite beschreibt, wie Sie den Designer starten, auf das richtige Arbeitsverzeichnis und die Kassendatenbank ausrichten und wie seine Teilbereiche zusammenhängen.</p>
+<h2 id="bkmrk-voraussetzungen">Voraussetzungen</h2>
+<ul id="bkmrk-die-itr-kasse-ist-au">
+<li>Die ITR Kasse ist auf dem Rechner installiert. Der Designer gehört zum Lieferumfang und wird über das Skript <code>StartDesigner.bat</code> gestartet.</li>
+<li>Die Kassendatenbank ist erreichbar. Ohne sie lassen sich Panels, die sich aus Warengruppen und Artikeln füllen, nicht sinnvoll aufbauen.</li>
+<li>Die Bildschirmauflösung des Kassenmonitors ist bekannt. Eine Maske muss ihr exakt entsprechen.</li>
+<li>Ein Testsystem steht bereit, auf dem die Maskenprogrammierung vor dem produktiven Einsatz geprüft werden kann.</li>
+
+</ul>
+<p class="callout warning" id="bkmrk-eine-maskenprogrammi">Eine Maskenprogrammierung greift tief in das Verhalten der Kasse ein. Testen Sie jede Änderung auf einem Testsystem, bevor sie für echte Verkaufsvorgänge genutzt wird, und testen Sie sie vor jedem Update erneut nach. Zum Test gehören neben der Bedienung auch die Zahlen in Transaktions- und Umsatzreport, die Berichte im CentralPoint und die Exporte des GoodCompanyDaemon. Die YUVENDA Enterprise Solutions GmbH übernimmt keine Gewähr dafür, dass eine nicht von ihr erstellte Maske das tut, was der Ersteller beabsichtigt hat.</p>
+<h2 id="bkmrk-so-gehen-sie-vor">So gehen Sie vor</h2>
+<ol id="bkmrk-designer-starten.-f%C3%BC">
+<li><strong>Designer starten.</strong> Führen Sie <code>StartDesigner.bat</code> aus.</li>
+<li><strong>Arbeitsverzeichnis wählen.</strong> Über <strong>Verzeichnis auswählen</strong> richten Sie den Designer auf das Verzeichnis <code>cashregister</code> der Kasse aus, deren Masken Sie bearbeiten. Alle Masken, Panels und Elemente werden als Dateien in diesem Verzeichnis abgelegt.</li>
+<li><strong>Datenbankverbindung herstellen.</strong> Über <strong>DB Verbindung</strong> verbinden Sie den Designer mit der Kassendatenbank. Aus ihr stammen Warengruppen, Artikel, Artikelbilder und Bediener, mit denen sich Panels automatisch füllen.</li>
+<li><strong>Teilbereich wählen.</strong> Der Designer ist nach Bausteinen aufgeteilt:</li>
+</ol>
+<div class="tabellenrahmen" tabindex="0" role="region" aria-label="Tabelle, seitlich scrollbar"><table id="bkmrk-teilbereich-wof%C3%BCr-bu">
+<thead>
+<tr>
+<th>Teilbereich</th>
+<th>Wofür</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Button Designer</strong></td>
+<td>Buttons anlegen, gestalten, mit Benutzerrolle, Aktion, Makro und Kommentar versehen</td>
+</tr>
+<tr>
+<td><strong>ToggleButton Designer</strong></td>
+<td>Umschalter, die zwischen zwei Zuständen wechseln</td>
+</tr>
+<tr>
+<td><strong>Textfeld Designer</strong></td>
+<td>Textfelder mit festem Text oder Variablen; lösen keine Aktion aus</td>
+</tr>
+<tr>
+<td><strong>Bontabellen Designer</strong></td>
+<td>Bonanzeige mit ihren Spalten</td>
+</tr>
+<tr>
+<td><strong>Bestelltabellen-Designer</strong></td>
+<td>Tabellen für die Bestellerfassung</td>
+</tr>
+<tr>
+<td><strong>EnableConditions / Bedingungen Designer</strong></td>
+<td>Bedingungen, unter denen ein Button aktiv ist</td>
+</tr>
+<tr>
+<td><strong>Panel Designer</strong></td>
+<td>Panels als Zusammenfassung von Elementen oder als automatisch gefüllte Fläche</td>
+</tr>
+<tr>
+<td><strong>Masken-Designer</strong></td>
+<td>Masken aus Panels zusammenstellen</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="5" id="bkmrk-bestand-pr%C3%BCfen.-date">
+<li><strong>Bestand prüfen.</strong> <strong>Datei → Prüfung durchführen</strong> markiert im Button Designer alle Buttons rot, die in keinem Panel verwendet werden. Ein Rechtsklick auf einen Button zeigt, in welchen Panels er eingebunden ist. Verwaltung, Umbenennen und Löschen funktionieren bei ToggleButtons, Bedingungen und Panels genauso wie bei Buttons; löschen lässt sich nur, was nirgends eingebunden ist.</li>
+</ol>
+<p id="bkmrk-eine-weitere-allgeme">Eine weitere allgemeine Funktion ist <strong>Zeige Popups in der Komponentenliste</strong>.</p>
+<h2 id="bkmrk-aufbau-des-arbeitsve">Aufbau des Arbeitsverzeichnisses</h2>
+<p id="bkmrk-der-designer-schreib">Der Designer schreibt reine Textdateien. Jeder Baustein liegt als eigene Datei in einem festen Unterverzeichnis:</p>
+<div class="codefeld"><div class="codefeld-kopf"><span class="codefeld-sprache">Text</span><button type="button" class="codefeld-kopieren">Kopieren</button></div><pre><code class="language-text">cashregister/
+  Icons/                          eigene Icons, je Unterverzeichnis ein Reiter im Auswahlfenster
+  mask/
+    masks/&lt;Maske&gt;.mask            Eigenschaften der Maske
+    masks/&lt;Maske&gt;.elements        welche Panels an welcher Position liegen
+    elements/panels/&lt;Panel&gt;.panel     Eigenschaften des Panels
+    elements/panels/&lt;Panel&gt;.elements  Elemente im Panel
+    elements/buttons/&lt;Button&gt;.btn     Gestaltung
+    elements/buttons/&lt;Button&gt;.btn.action  Aktion
+    elements/iconbuttons/&lt;Button&gt;.ibtn    Button mit Artikelbild aus der Datenbank
+    elements/textfields/&lt;Textfeld&gt;.txtfld
+    elements/receiptTables/&lt;Tabelle&gt;.table
+    elements/conditions/&lt;Bedingung&gt;.enbl
+    elements/togglebuttons/&lt;Umschalter&gt;.tbtn
+    backgrounds/                  Hintergrundbilder
+</code></pre></div>
+<p class="callout warning" id="bkmrk-namen-von-masken%2C-pa">Namen von Masken, Panels und Elementen sind Verweise: Aktionen springen Masken über ihren Namen an, Panels verweisen über den Namen auf ihren Vorlagebutton. Wer einen Namen ändert, muss jeden Verweis darauf mitziehen. Im Zweifel den Namen behalten und den Inhalt tauschen.</p>
+<p id="bkmrk-bearbeiten-sie-diese">Bearbeiten Sie diese Dateien nicht mit einem Texteditor. Der Designer erwartet ein bestimmtes Format und verwirft Einträge, die davon abweichen.</p>
+<h2 id="bkmrk-ergebnis-pr%C3%BCfen">Ergebnis prüfen</h2>
+<ol id="bkmrk-der-designer-startet">
+<li>Der Designer startet und die Komponentenlisten zeigen die vorhandenen Buttons, Panels und Masken der gewählten Kasse.</li>
+<li>Ein Panel vom Typ Warengruppen zeigt in der Vorschau die tatsächlichen Warengruppen der Kasse — dann steht die Datenbankverbindung.</li>
+<li><strong>Datei → Prüfung durchführen</strong> läuft durch und meldet keine unerwartet ungenutzten Buttons.</li>
+</ol>
+<h2 id="bkmrk-wenn-es-nicht-funkti">Wenn es nicht funktioniert</h2>
+<ul id="bkmrk-die-komponentenliste">
+<li><strong>Die Komponentenlisten sind leer.</strong> Es ist das falsche Arbeitsverzeichnis gewählt. Prüfen Sie über <strong>Verzeichnis auswählen</strong>, ob das Verzeichnis <code>cashregister</code> der gewünschten Kasse eingestellt ist.</li>
+<li><strong>Automatisch gefüllte Panels bleiben leer.</strong> Prüfen Sie die <strong>DB Verbindung</strong> und ob in der Kassendatenbank Warengruppen und Artikel vorhanden sind.</li>
+<li><strong>Eine Änderung ist an der Kasse nicht zu sehen.</strong> Die geänderte Maske ist noch nicht übertragen oder noch nicht als Startmaske aktiv — siehe <a href="../../produkte/kassen-designer/geanderte-masken-auf-die-kassen-ubertragen.html" class="kette"><span class="glied">Produkte</span> <span class="pfeil">→</span> <span class="glied">Kassen-Designer</span> <span class="pfeil">→</span> <span class="glied">Geänderte Masken auf die Kassen übertragen</span></a>.</li>
+</ul>
+<h2 id="bkmrk-weitere-informatione">Weitere Informationen</h2>
+<ul id="bkmrk-itr-partner-service-">
+<li><a href="../../produkte/kassen-designer/kassenmasken-anpassen-grundlagen.html" class="kette"><span class="glied">Produkte</span> <span class="pfeil">→</span> <span class="glied">Kassen-Designer</span> <span class="pfeil">→</span> <span class="glied">Kassenmasken anpassen: Grundlagen</span></a></li>
+<li><a href="../../produkte/kassen-designer/panels-gestalten.html" class="kette"><span class="glied">Produkte</span> <span class="pfeil">→</span> <span class="glied">Kassen-Designer</span> <span class="pfeil">→</span> <span class="glied">Panels gestalten</span></a></li>
+<li><a href="../../produkte/kassen-designer/bon-und-bestelltabellen-gestalten.html" class="kette"><span class="glied">Produkte</span> <span class="pfeil">→</span> <span class="glied">Kassen-Designer</span> <span class="pfeil">→</span> <span class="glied">Bon- und Bestelltabellen gestalten</span></a></li>
+<li><a href="../../produkte/kassen-designer/button-aktionen-referenz.html" class="kette"><span class="glied">Produkte</span> <span class="pfeil">→</span> <span class="glied">Kassen-Designer</span> <span class="pfeil">→</span> <span class="glied">Button-Aktionen: Referenz</span></a></li>
+<li><a href="../../produkte/kassen-designer/enableconditions-referenz.html" class="kette"><span class="glied">Produkte</span> <span class="pfeil">→</span> <span class="glied">Kassen-Designer</span> <span class="pfeil">→</span> <span class="glied">EnableConditions: Referenz</span></a></li>
+</ul></div></main>
+  <aside class="spalte-rechts"><div class="seiteninhalt"><h2>Seiteninhalt</h2><ul><li class="e2"><a href="#bkmrk-voraussetzungen">Voraussetzungen</a></li><li class="e2"><a href="#bkmrk-so-gehen-sie-vor">So gehen Sie vor</a></li><li class="e2"><a href="#bkmrk-aufbau-des-arbeitsve">Aufbau des Arbeitsverzeichnisses</a></li><li class="e2"><a href="#bkmrk-ergebnis-pr%C3%BCfen">Ergebnis prüfen</a></li><li class="e2"><a href="#bkmrk-wenn-es-nicht-funkti">Wenn es nicht funktioniert</a></li><li class="e2"><a href="#bkmrk-weitere-informatione">Weitere Informationen</a></li></ul></div></aside>
+</div>
+<footer class="fuss">
+  <span>ITR POS Partner</span>
+  <span class="fuss-rechts">
+    <span>&copy; 2026 IT Relations GmbH &middot; Weitergabe nur mit Zustimmung</span>
+    <a href="https://itrelations.de/de/impressum" target="_blank" rel="noopener">Impressum</a>
+    <span>Stand 02.12.2026</span>
+  </span>
+</footer>
+<script src="../../assets/suche.js?v=ed78121d"></script>
+</body>
+</html>
